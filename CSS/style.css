@@ -1,0 +1,306 @@
+/* Global */
+body {
+  font-family: var(--font-family);
+  background-color: #f5f5f5;
+  color: var(--second-color);
+}
+:root {
+  --main-color: #1e1e1e;
+  --second-color: #4e4e4e;
+  --font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+html {
+  scroll-behavior: smooth;
+}
+* {
+  box-sizing: border-box;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--main-color);
+}
+a,
+span {
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+.p-6 {
+  padding-block: 60px;
+}
+
+/* NavBar */
+
+.nav-link {
+  color: white;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 0.25rem;
+  text-decoration: none;
+}
+.nav-link:focus {
+  color: white;
+}
+.nav-link:hover {
+  color: white;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: white;
+  transition: width 0.25s ease;
+}
+.nav-link:hover::after,
+.nav-link:focus::after {
+  width: 100%;
+}
+
+/* Home Section */
+.home-section {
+  background-image: linear-gradient(#000000ad, #000000ad),
+    url(../images/hero-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.home-section h1 {
+  font-size: 75px;
+}
+.home-section p::after {
+  content: "";
+  border-right: 4px solid white;
+  animation: typing alternate infinite 20s;
+}
+@keyframes typing {
+  0% {
+    content: "D";
+  }
+  3% {
+    content: "Des";
+  }
+  6% {
+    content: "Desig";
+  }
+  9% {
+    content: "Designe";
+  }
+  12% {
+    content: "Designer";
+  }
+  15% {
+    content: "Designe";
+  }
+  18% {
+    content: "Desig";
+  }
+  21% {
+    content: "Des";
+  }
+  24% {
+    content: "D";
+  }
+
+  27% {
+    content: "";
+  }
+  30% {
+    content: "Dev";
+  }
+  33% {
+    content: "Devel";
+  }
+  36% {
+    content: "Develop";
+  }
+  39% {
+    content: "Developer";
+  }
+  42% {
+    content: "Develop";
+  }
+  45% {
+    content: "Devel";
+  }
+  48% {
+    content: "Dev";
+  }
+  51% {
+    content: "D";
+  }
+
+  54% {
+    content: "";
+  }
+  57% {
+    content: "F";
+  }
+  60% {
+    content: "Fre";
+  }
+  63% {
+    content: "Freel";
+  }
+  69% {
+    content: "Freelan";
+  }
+  72% {
+    content: "Freelance";
+  }
+  75% {
+    content: "Freelan";
+  }
+  78% {
+    content: "Freel";
+  }
+  81% {
+    content: "Fre";
+  }
+  84% {
+    content: "F";
+  }
+
+  86% {
+    content: "";
+  }
+  88% {
+    content: "P";
+  }
+  90% {
+    content: "Pho";
+  }
+  92% {
+    content: "Photog";
+  }
+  94% {
+    content: "Photograph";
+  }
+  95% {
+    content: "Photographer";
+  }
+  96% {
+    content: "Photograph";
+  }
+  97% {
+    content: "Photog";
+  }
+  98% {
+    content: "Pho";
+  }
+  99% {
+    content: "P";
+  }
+  100% {
+    content: "";
+  }
+}
+
+/* About Section */
+.about-section {
+  background-color: #f5f5f5;
+}
+.about-color {
+  background-color: white;
+  padding: 70px 50px;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+.about-section .title-s {
+  color: var(--main-color);
+  line-height: 1.7;
+}
+.about-section p.title-progress {
+  margin-block: 10px;
+}
+.about-section .progress {
+  border-radius: 0;
+  height: 10px;
+}
+.about-section .inner h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100px;
+  background: #0078ff;
+}
+
+/* Services Section */
+.services-section h2 {
+  font-size: 50px;
+}
+.services-section .services-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  height: 5px;
+  width: 40px;
+  background: #0078ff;
+}
+.services-section .card-body p {
+  color: var(--second-color);
+}
+.services-section .card i {
+  color: var(--main-color);
+}
+.services-section .card {
+  padding-block: 40px;
+  padding-inline: 10px;
+}
+.services-section .icon-box {
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+  line-height: 1.55;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 0 0 10px #0078ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.services-section .card:hover .icon-box {
+  background: #0d6efd;
+  box-shadow: 0 0 0 10px #cde1f8;
+  transition: all 500ms ease;
+}
+.services-section .card:hover .icon-box i {
+  color: #fff;
+}
+
+/* Number Section */
+.numbers-section {
+  height: 400px;
+  background-image: linear-gradient(#0077ffad, #0077ffad),
+    url(../images/counters-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.numbers-section .inner .icon-box {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  line-height: 1.55;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 0 0 10px #cde1f8;
+}
